@@ -1,0 +1,15 @@
+Mila's Companion Manager — Skyrim LE
+
+Это пакет исходников разработки, а не готовый к установке мод.
+
+Требования:
+- Skyrim Legendary Edition (32-bit)
+- SKSE 1.7.3 для LE
+- SkyUI 5.1 для LE
+- UIExtensions для LE
+- Creation Kit LE / Papyrus Compiler
+
+Читайте Docs/PLUGIN_SETUP_RU.md.
+Скомпилируйте PSC в PEX, создайте и настройте ESP-записи и алиасы в Creation Kit, затем тестируйте на отдельном сохранении.
+
+Готовые ESP / PEX в репозитории пока отсутствуют.
