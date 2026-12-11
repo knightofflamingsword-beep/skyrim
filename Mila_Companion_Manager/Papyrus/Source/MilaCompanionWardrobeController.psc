@@ -70,7 +70,7 @@ Function ShowEquipmentMenu()
         menu.ResetMenu()
 
         Int inventoryCount = _managedFollower.GetNumItems()
-        Form[] visibleForms = new Form[inventoryCount]
+        Form[] visibleForms = new Form[120]
         Int visibleCount = 0
         Int i = 0
 
