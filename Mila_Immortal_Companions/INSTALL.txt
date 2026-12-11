@@ -1,0 +1,8 @@
+Skyrim LE — Mila's Immortal Companions
+
+1. Extract the source package.
+2. Copy Mila_Immortal_Companions.pas into TES5Edit\Edit Scripts\.
+3. Follow README_RU.md to generate the ESP from your installed load order.
+
+The repository contains the xEdit generator source, not a prebuilt ESP.
+The script has not yet been validated in TES5Edit LE.
